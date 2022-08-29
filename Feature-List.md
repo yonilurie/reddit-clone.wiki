@@ -37,3 +37,8 @@
 	* Delete
 		* A user can delete their vote
 
+### Future Features
+
+1. Search
+
+2. Follow Users
