@@ -37,8 +37,14 @@
 
 ![Single Post](https://github.com/yonilurie/reddit-clone/blob/main/reddit-screenshots/single-post.png)
 
+## Create Post
+
+![Create Post](https://github.com/yonilurie/reddit-clone/blob/main/reddit-screenshots/create-post.png)
+
 ## Edit Post
 
-## Create Comment
+![Edit Post](https://github.com/yonilurie/reddit-clone/blob/main/reddit-screenshots/edit-post.png)
 
-## Edit Comment
+## Edit/Create Comment
+
+![Edit Comment](https://github.com/yonilurie/reddit-clone/blob/main/reddit-screenshots/edit-comment.png)
