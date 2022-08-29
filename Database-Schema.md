@@ -1,0 +1,1 @@
+![Database Schema](https://github.com/yonilurie/reddit-clone/blob/main/images/db.png)
