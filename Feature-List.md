@@ -42,3 +42,5 @@
 1. Search
 
 2. Follow Users
+
+3. Reply to comments 
