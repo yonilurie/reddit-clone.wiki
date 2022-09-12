@@ -49,12 +49,12 @@ As a registered user
 * I want to be able to create a post
 	* So I can share my pictures, interesting links, or my thoughts with the world
 		* When I'm on the /submit page
-			* I want to be to input my link/image/text into a form with error validation so I can fix any mistakes
+			* I want to be to input my link to another site /image from my device / or text into a form with error validation so I can fix any mistakes
 ### Update a Post
 As a registered user
 * I want to be able to update my existing posts
 	* So I can fix any mistakes I might have made
-		* When I'm on that posts page
+		* When I'm on that posts page or on my profile page
 			* I want to be able to edit my post and receive clear error validation so I can fix any mistakes
 ### Delete a Post
 As a registered user
