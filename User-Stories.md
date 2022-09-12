@@ -97,13 +97,6 @@ As a registered user
 		* I want to be able to click a button on the /r/:subredditName/delete page
 			* To delete my subreddit
 
-## Comments
-### Add a comment
-As a registered user
-* I want to be able to add a comment to a post
-	* When I’m on the posts page
-		* I can create a comment and submit it
-			* So that I can share my opinion about a post or respond to comments
 
 ## Upvote/Downvote
 ### Vote on a post/comment
@@ -132,7 +125,13 @@ As a registered user
 			* So my vote will be removed 
 
 ## Future features
-
+## Comments
+### Add a comment
+As a registered user
+* I want to be able to add a comment to a post
+	* When I’m on the posts page
+		* I can create a comment and submit it
+			* So that I can share my opinion about a post or respond to comments
 ### View comments
 As a registered/unregistered user
 * I want to be able to view a specific posts comments
