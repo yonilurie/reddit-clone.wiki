@@ -48,7 +48,7 @@ So that nobody else can use my account
 As a registered user 
 * I want to be able to create a post
 	* So I can share my pictures, interesting links, or my thoughts with the world
-		* When I'm on the /submit page
+		* When I'm on the /user/:username/submit page
 			* I want to be to input my link to another site /image from my device / or text into a form with error validation so I can fix any mistakes
 ### Update a Post
 As a registered user
@@ -60,7 +60,7 @@ As a registered user
 As a registered user
 * I want to be able to delete my posts
 	* So I can remove a post I regret or no longer want to share
-		* When I am on that posts page
+		* When I am on that posts page or my profile page
 			* I want to be able able to click a button to delete the button with a verification so I do not accidentally click delete
 ### View a post
 As a registered/unregistered user
@@ -94,7 +94,7 @@ As a registered/unregistered user
 As a registered user
 * I want to be able to delete my subreddit
 	* If I decide I no longer want this community to exist, or if I do not want to moderate it
-		* I want to be able to click a button 
+		* I want to be able to click a button on the /r/:subredditName/delete page
 			* To delete my subreddit
 
 ## Comments
@@ -104,24 +104,6 @@ As a registered user
 	* When I’m on the posts page
 		* I can create a comment and submit it
 			* So that I can share my opinion about a post or respond to comments
-### View comments
-As a registered/unregistered user
-* I want to be able to view a specific posts comments
-	* When I'm on the posts page
-		* I can view it's comments
-			* So that I can see what people think about the content
-### Update comments
-As a registered user
-* I want to be able to edit my comment
-	* When I’m on the posts page
-		* I can click the edit button to change the contents of my comment
-			*So I can fix any mistakes in my comment
-### Delete comments
-As a registered user
-* I want to be able to delete my comment
-	* When I’m on the posts page
-		* I can click the delete button on the comment
-			* So I can delete a comment I don't want shown 
 
 ## Upvote/Downvote
 ### Vote on a post/comment
@@ -148,3 +130,24 @@ As a registered user
 	* When I’m on the posts page, or any feed on the site
 		* I can click the same vote icon I clicked before
 			* So my vote will be removed 
+
+## Future features
+
+### View comments
+As a registered/unregistered user
+* I want to be able to view a specific posts comments
+	* When I'm on the posts page
+		* I can view it's comments
+			* So that I can see what people think about the content
+### Update comments
+As a registered user
+* I want to be able to edit my comment
+	* When I’m on the posts page
+		* I can click the edit button to change the contents of my comment
+			*So I can fix any mistakes in my comment
+### Delete comments
+As a registered user
+* I want to be able to delete my comment
+	* When I’m on the posts page
+		* I can click the delete button on the comment
+			* So I can delete a comment I don't want shown 
